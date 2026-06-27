@@ -1,0 +1,164 @@
+@tailwind base;
+
+@tailwind components;
+
+@tailwind utilities;
+
+
+
+@layer base {
+
+  * {
+
+    @apply border-border;
+
+  }
+
+
+
+  body {
+
+    @apply bg-background text-foreground font-sans antialiased;
+
+    background-color: #050B1F;
+
+  }
+
+}
+
+
+
+@layer components {
+
+  .glass-card {
+
+    @apply rounded-xl border border-white/[0.08] bg-white/[0.03] backdrop-blur-md;
+
+  }
+
+
+
+  .glass-card-hover {
+
+    @apply glass-card transition-all duration-300 hover:border-primary/20 hover:bg-white/[0.05];
+
+  }
+
+
+
+  .glow-card {
+
+    box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.04), 0 4px 24px rgba(0, 0, 0, 0.2);
+
+  }
+
+
+
+  .sidebar-active {
+
+    @apply bg-white/10 text-foreground;
+
+  }
+
+
+
+  .page-header-label {
+
+    @apply text-xs font-medium uppercase tracking-wider;
+
+  }
+
+
+
+  .status-confirmada {
+
+    @apply bg-primary/20 text-primary border-primary/30;
+
+  }
+
+
+
+  .status-pendente {
+
+    @apply bg-warning/20 text-warning border-warning/30;
+
+  }
+
+
+
+  .status-cancelada {
+
+    @apply bg-destructive/20 text-destructive border-destructive/30;
+
+  }
+
+
+
+  .status-concluida {
+
+    @apply bg-info/20 text-info border-info/30;
+
+  }
+
+
+
+  .demo-profile-admin {
+
+    @apply border-destructive/20 bg-destructive/5 hover:border-destructive/40 hover:bg-destructive/10;
+
+  }
+
+
+
+  .demo-profile-atendente {
+
+    @apply border-warning/20 bg-warning/5 hover:border-warning/40 hover:bg-warning/10;
+
+  }
+
+
+
+  .demo-profile-cliente {
+
+    @apply border-primary/20 bg-primary/5 hover:border-primary/40 hover:bg-primary/10;
+
+  }
+
+}
+
+
+
+::-webkit-scrollbar {
+
+  width: 6px;
+
+  height: 6px;
+
+}
+
+
+
+::-webkit-scrollbar-track {
+
+  background: rgba(255, 255, 255, 0.05);
+
+}
+
+
+
+::-webkit-scrollbar-thumb {
+
+  background: rgba(34, 197, 94, 0.3);
+
+  border-radius: 3px;
+
+}
+
+
+
+::-webkit-scrollbar-thumb:hover {
+
+  background: rgba(34, 197, 94, 0.5);
+
+}
+
